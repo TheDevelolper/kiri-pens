@@ -13,7 +13,7 @@
     "deploy": "cd ./astro-site && astro build && cd .. && touch dist/.nojekyll && npx gh-pages -d dist --dotfiles"
   },
   "dependencies": {
-    "astro": "^6.0.5"
+    "astro": "^6.4.6"
   },
   "devDependencies": {
     "gh-pages": "^6.3.0"
